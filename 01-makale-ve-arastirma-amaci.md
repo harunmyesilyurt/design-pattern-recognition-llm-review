@@ -64,4 +64,6 @@ Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2
 
 ---
 
-**Çalışma notu:** Bu dosya raporun başlangıç taslağıdır. İzleyen aşamalarda yöntem, bulgular, OOP bağlantısı, en az üç temel önceki kaynak, kişisel değerlendirmeler ve birleşik kaynakça ayrı bölümler olarak eklenecektir.
+**Çalışma notu:** Bu dosya raporun başlangıç taslağıdır. İzleyen aşamalarda yöntem, bulgular, OOP bağlantısı, en az üç temel önceki kaynak, kişisel değerlendirmeler ve birleşik kaynakça ayrı bölümler olarak eklenecektir.  
+
+
