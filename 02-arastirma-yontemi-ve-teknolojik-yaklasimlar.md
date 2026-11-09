@@ -123,6 +123,7 @@ Yazarlar, desen içeren ve içermeyen programları ve betikleri içeren bir yeni
 
 Yöntem, yoğun kural tanımı gerektiren klasik yaklaşımlara kıyasla sade bir hat kurmaktadır: hazır bir modelden vektör al, az sayıda etiketli örnekle k-NN uygula. Bu sadelik, yaklaşımın farklı modellere kolayca uygulanabilmesini sağlamaktadır. Öte yandan veri kümesinin küçüklüğü (özellikle 9 Builder ve 10 Factory Method örneği), %80/%20 ayrımında test kümesine yalnızca birkaç pozitif örnek düşmesine yol açmaktadır. Bu durum, sonraki bölümde sunulan F1 değerlerinin yüksek standart sapmalarla birlikte okunmasını gerektirmektedir.
 
+
 ## Kaynakça (bu dosyada kullanılan)
 
 Barbudo, R., Ramírez, A., Servant, F., & Romero, J. R. (2021). GEML: A grammar-based evolutionary machine learning approach for design-pattern detection. *Journal of Systems and Software, 175*, Article 110919. https://doi.org/10.1016/j.jss.2021.110919
