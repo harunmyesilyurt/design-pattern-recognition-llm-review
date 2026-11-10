@@ -197,3 +197,4 @@ Makalenin bulguları toplu olarak değerlendirildiğinde, kod gömme vektörleri
 Bernardi, M. L., Cimitile, M., & Di Lucca, G. (2014). Design pattern detection using a DSL-driven graph matching approach. *Journal of Software: Evolution and Process, 26*(12), 1233–1266. https://doi.org/10.1002/smr.1674
 
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
+
