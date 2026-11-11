@@ -121,3 +121,4 @@ Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1995). *Design patterns: Elem
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
 
 Tsantalis, N., Chatzigeorgiou, A., Stephanides, G., & Halkidis, S. T. (2006). Design pattern detection using similarity scoring. *IEEE Transactions on Software Engineering, 32*(11), 896–909. https://doi.org/10.1109/TSE.2006.112
+
