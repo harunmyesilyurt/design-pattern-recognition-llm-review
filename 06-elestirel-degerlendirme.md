@@ -90,3 +90,4 @@ Bu bölümde makalenin güçlü yönleri ve sınırlılıkları bilimsel açıda
 ## Kaynakça (bu dosyada kullanılan)
 
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
+
