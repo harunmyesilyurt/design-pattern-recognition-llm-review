@@ -49,7 +49,7 @@ Bu tasarımın önemli bir sonucu vardır: Sınıflandırma görevi, beş deseni
 Çalışma, Gang of Four kataloğundaki **yaratımsal** (*creational*) desenlerle sınırlandırılmıştır: Singleton, Builder, Prototype, Abstract Factory ve Factory Method. Yazarlar bu tercihi üç gerekçeye dayandırmaktadır (Pandey vd., 2025, Bölüm 5.3):
 
 - Bu desenler yazılım mühendisliği topluluğunda yaygın olarak tanınmaktadır ve SparT, DBF, RaM, DPD ve GEML gibi önceki yöntemlerde de kullanılmıştır. Bu durum sonuçların literatürle karşılaştırılmasını mümkün kılmaktadır.
-- Rahman ve arkadaşlarının (2023) bulgusuna göre yaratımsal desenlerin yazılım kalitesine olumlu etkisi davranışsal ve yapısal desenlere göre daha belirgindir.
+- Rahman ve arkadaşlarının (2023, akt. Pandey vd., 2025) bulgusuna göre yaratımsal desenlerin yazılım kalitesine olumlu etkisi davranışsal ve yapısal desenlere göre daha belirgindir.
 - Çalışmanın amacı ilk aşamada yaklaşımın umut verici olup olmadığını görmektir. Bu nedenle karmaşıklığı yönetmek için desen türleri bir tür ile sınırlandırılmıştır.
 
 Yazarlar seçilen desenlerin farklı soyutlama düzeylerini temsil ettiğini de vurgulamaktadır. Singleton özel kurucu (*private constructor*) ve statik örnek alanı gibi belirgin işaretleri olan basit bir desendir. Builder ve Prototype nesne oluşturmayı soyutlayan orta düzey desenlerdir. Abstract Factory ve Factory Method ise daha yüksek soyutlama içerdiklerinden tanınmaları daha güç kabul edilmektedir.
@@ -103,12 +103,12 @@ Tutarlılık sorusunu (AS3) yanıtlamak için yazarlar, farklı negatif örnek k
 
 ### 3.8. Karşılaştırma için seçilen önceki yöntemler
 
-Dil modeli tabanlı sonuçlar, Moreira ve arkadaşlarının (2022) derlemesinden de yararlanılarak seçilen beş yöntemle karşılaştırılmıştır (Pandey vd., 2025, Bölüm 5.5):
+Dil modeli tabanlı sonuçlar, Moreira ve arkadaşlarının (2022, akt. Pandey vd., 2025) derlemesinden de yararlanılarak seçilen beş yöntemle karşılaştırılmıştır (Pandey vd., 2025, Bölüm 5.5):
 
 - **SparT** (Xiong & Li, 2019): Java'ya özgü deyimsel uygulama kalıplarının eşleştirilmesine dayanır.
 - **DPD** (Tsantalis vd., 2006): Grafik köşeleri arasındaki benzerlik puanlamasına dayanır.
 - **DBF** (Bernardi vd., 2014): Alana özgü bir dil ile tanımlanan grafik eşleştirmesine dayanır. Makalede bu yöntem bazı yerlerde "DPF" olarak da anılmaktadır.
-- **RaM** (Rasool & Mäder, 2014): Özellik türlerine dayalı, özelleştirilebilir bir tanıma yaklaşımıdır.
+- **RaM** (Rasool & Mäder, 2014, akt. Pandey vd., 2025): Özellik türlerine dayalı, özelleştirilebilir bir tanıma yaklaşımıdır.
 - **GEML** (Barbudo vd., 2021): Dilbilgisi tabanlı evrimsel makine öğrenmesiyle kural üretir.
 
 Makalede bu yöntemlerin aynı deney düzeneğinde yeniden çalıştırıldığına ilişkin bir ifade yer almamaktadır. Karşılaştırma tablolarında bazı hücrelerin "N/A" olarak bırakılması da değerlerin ilgili çalışmalarda raporlanan sonuçlardan aktarıldığını düşündürmektedir. Bu nokta Bölüm 7'de eleştirel açıdan değerlendirilmektedir.
@@ -122,7 +122,6 @@ Yazarlar, desen içeren ve içermeyen programları ve betikleri içeren bir yeni
 ### 3.10. Bölüm değerlendirmesi
 
 Yöntem, yoğun kural tanımı gerektiren klasik yaklaşımlara kıyasla sade bir hat kurmaktadır: hazır bir modelden vektör al, az sayıda etiketli örnekle k-NN uygula. Bu sadelik, yaklaşımın farklı modellere kolayca uygulanabilmesini sağlamaktadır. Öte yandan veri kümesinin küçüklüğü (özellikle 9 Builder ve 10 Factory Method örneği), %80/%20 ayrımında test kümesine yalnızca birkaç pozitif örnek düşmesine yol açmaktadır. Bu durum, sonraki bölümde sunulan F1 değerlerinin yüksek standart sapmalarla birlikte okunmasını gerektirmektedir.
-
 
 ## Kaynakça (bu dosyada kullanılan)
 
