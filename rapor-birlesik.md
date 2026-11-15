@@ -1,5 +1,7 @@
 # Büyük Dil Modelleri ile Tasarım Desenlerinin Tanınması: Akademik Makale İncelemesi
 
+**Rapor deposu:** https://github.com/harunmyesilyurt/design-pattern-recognition-llm-review
+
 ## 1. Makalenin Kimliği ve Seçilme Gerekçesi
 
 **Makale adı:** Design Pattern Recognition: A Study of Large Language Models  
@@ -109,7 +111,7 @@ Bu tasarımın önemli bir sonucu vardır: Sınıflandırma görevi, beş deseni
 Çalışma, Gang of Four kataloğundaki **yaratımsal** (*creational*) desenlerle sınırlandırılmıştır: Singleton, Builder, Prototype, Abstract Factory ve Factory Method. Yazarlar bu tercihi üç gerekçeye dayandırmaktadır (Pandey vd., 2025, Bölüm 5.3):
 
 - Bu desenler yazılım mühendisliği topluluğunda yaygın olarak tanınmaktadır ve SparT, DBF, RaM, DPD ve GEML gibi önceki yöntemlerde de kullanılmıştır. Bu durum sonuçların literatürle karşılaştırılmasını mümkün kılmaktadır.
-- Rahman ve arkadaşlarının (2023) bulgusuna göre yaratımsal desenlerin yazılım kalitesine olumlu etkisi davranışsal ve yapısal desenlere göre daha belirgindir.
+- Rahman ve arkadaşlarının (2023, akt. Pandey vd., 2025) bulgusuna göre yaratımsal desenlerin yazılım kalitesine olumlu etkisi davranışsal ve yapısal desenlere göre daha belirgindir.
 - Çalışmanın amacı ilk aşamada yaklaşımın umut verici olup olmadığını görmektir. Bu nedenle karmaşıklığı yönetmek için desen türleri bir tür ile sınırlandırılmıştır.
 
 Yazarlar seçilen desenlerin farklı soyutlama düzeylerini temsil ettiğini de vurgulamaktadır. Singleton özel kurucu (*private constructor*) ve statik örnek alanı gibi belirgin işaretleri olan basit bir desendir. Builder ve Prototype nesne oluşturmayı soyutlayan orta düzey desenlerdir. Abstract Factory ve Factory Method ise daha yüksek soyutlama içerdiklerinden tanınmaları daha güç kabul edilmektedir.
@@ -163,12 +165,12 @@ Tutarlılık sorusunu (AS3) yanıtlamak için yazarlar, farklı negatif örnek k
 
 ### 3.8. Karşılaştırma için seçilen önceki yöntemler
 
-Dil modeli tabanlı sonuçlar, Moreira ve arkadaşlarının (2022) derlemesinden de yararlanılarak seçilen beş yöntemle karşılaştırılmıştır (Pandey vd., 2025, Bölüm 5.5):
+Dil modeli tabanlı sonuçlar, Moreira ve arkadaşlarının (2022, akt. Pandey vd., 2025) derlemesinden de yararlanılarak seçilen beş yöntemle karşılaştırılmıştır (Pandey vd., 2025, Bölüm 5.5):
 
 - **SparT** (Xiong & Li, 2019): Java'ya özgü deyimsel uygulama kalıplarının eşleştirilmesine dayanır.
 - **DPD** (Tsantalis vd., 2006): Grafik köşeleri arasındaki benzerlik puanlamasına dayanır.
 - **DBF** (Bernardi vd., 2014): Alana özgü bir dil ile tanımlanan grafik eşleştirmesine dayanır. Makalede bu yöntem bazı yerlerde "DPF" olarak da anılmaktadır.
-- **RaM** (Rasool & Mäder, 2014): Özellik türlerine dayalı, özelleştirilebilir bir tanıma yaklaşımıdır.
+- **RaM** (Rasool & Mäder, 2014, akt. Pandey vd., 2025): Özellik türlerine dayalı, özelleştirilebilir bir tanıma yaklaşımıdır.
 - **GEML** (Barbudo vd., 2021): Dilbilgisi tabanlı evrimsel makine öğrenmesiyle kural üretir.
 
 Makalede bu yöntemlerin aynı deney düzeneğinde yeniden çalıştırıldığına ilişkin bir ifade yer almamaktadır. Karşılaştırma tablolarında bazı hücrelerin "N/A" olarak bırakılması da değerlerin ilgili çalışmalarda raporlanan sonuçlardan aktarıldığını düşündürmektedir. Bu nokta Bölüm 7'de eleştirel açıdan değerlendirilmektedir.
@@ -221,9 +223,9 @@ Silhouette skorlarının tamamı sıfıra çok yakındır ve üç model için ne
 
 Tablo 5'e göre RoBERTa üç ölçütte de en yüksek ortalamaya sahiptir. CodeGPT ikinci, CodeBERT üçüncü sıradadır. Makalenin özetinde verilen 0,91 (RoBERTa), 0,79 (CodeGPT) ve 0,77 (CodeBERT) değerleri bu tabloyla örtüşmektedir. CodeT5'in kesinliği yüksek (0,81) fakat duyarlılığı düşüktür (0,73). Bu durum, modelin "desen var" dediğinde çoğunlukla haklı olduğunu, ancak deseni içeren dosyaların önemli bir kısmını kaçırdığını göstermektedir. Code2Vec ise tüm ölçütlerde en düşük değerleri almıştır.
 
-**RoBERTa'nın F1 değerine ilişkin raporlama farkı.** RoBERTa'nın ortalama F1 değeri makalenin özetinde, 6.1. bölümünde ve Tablo 7, 8 ve 12'de **0,91** olarak verilmektedir. Buna karşılık önceki yöntemlerle karşılaştırmanın yapıldığı 6.3. bölümün metninde aynı değer **0,90** olarak yazılmıştır. Bu bölümde değerin "Tablo 2'nin son satırında" gösterildiği belirtilmektedir. Oysa Tablo 2 veri kümesini tanıtan tablodur ve bu atıf da bir yazım hatası olarak görünmektedir. İnceleme sırasında yapılan basit bir hesaplama farkın kaynağına ilişkin bir ipucu vermektedir. Tablo 7'deki desen bazlı RoBERTa F1 değerlerinin aritmetik ortalaması yaklaşık 0,90'dır (0,92 + 1 + 0,82 + 0,86 + 0,91 = 4,51; 4,51 / 5 ≈ 0,90). Tablo 8 ve 12'deki desen değerlerinin ortalaması ise yaklaşık 0,89'dur. Makale "ortalama" değerinin desen ortalamalarından mı yoksa tekrarlar üzerinden mi hesaplandığını açıklamamaktadır. Bu nedenle bu raporda RoBERTa için **makalenin ana bulgusu olarak 0,91** kullanılmakta, ancak 0,90 değerinin de makalede raporlandığı not edilmektedir.
+**RoBERTa'nın F1 değerine ilişkin raporlama farkı.** RoBERTa'nın ortalama F1 değeri makalenin özetinde, 6.1. bölümünde ve Tablo 7, 8 ve 12'sinde **0,91** olarak verilmektedir. Buna karşılık önceki yöntemlerle karşılaştırmanın yapıldığı 6.3. bölümün metninde aynı değer **0,90** olarak yazılmıştır. Bu bölümde değerin "Tablo 2'nin son satırında" gösterildiği belirtilmektedir. Oysa makalenin Tablo 2'si veri kümesini tanıtan tablodur ve bu atıf da bir yazım hatası olarak görünmektedir. İnceleme sırasında yapılan basit bir hesaplama farkın kaynağına ilişkin bir ipucu vermektedir. Makalenin Tablo 7'sindeki desen bazlı RoBERTa F1 değerlerinin aritmetik ortalaması yaklaşık 0,90'dır (0,92 + 1 + 0,82 + 0,86 + 0,91 = 4,51; 4,51 / 5 ≈ 0,90). Makalenin Tablo 8 ve 12'sindeki desen değerlerinin ortalaması ise yaklaşık 0,89'dur. Makale "ortalama" değerinin desen ortalamalarından mı yoksa tekrarlar üzerinden mi hesaplandığını açıklamamaktadır. Bu nedenle bu raporda RoBERTa için **makalenin ana bulgusu olarak 0,91** kullanılmakta, ancak 0,90 değerinin de makalede raporlandığı not edilmektedir.
 
-**Değişkenlik.** En yüksek ortalama tek başına yeterli bir ölçüt değildir. Makalede her modelin desenler arasındaki F1 standart sapması da raporlanmıştır (Tablo 6 ve 8).
+**Değişkenlik.** En yüksek ortalama tek başına yeterli bir ölçüt değildir. Makalede her modelin desenler arasındaki F1 standart sapması da raporlanmıştır (Pandey vd., 2025, Tablo 6 ve 8).
 
 **Tablo 6.** Modellerin desen bazında F1 skorları ve desenler arası standart sapma (Pandey vd., 2025, Tablo 8)
 
@@ -237,7 +239,7 @@ Tablo 5'e göre RoBERTa üç ölçütte de en yüksek ortalamaya sahiptir. CodeG
 | **Model ort.** | 0,70 | 0,77 | 0,79 | 0,76 | 0,91 | – | – |
 | **Std. sapma** | 0,081 | **0,025** | 0,066 | 0,082 | 0,074 | – | – |
 
-Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer ise CodeT5'e (0,082) ve Code2Vec'e (0,081) aittir. Yazarlar bu nedenle CodeBERT'i "en güvenilir" model olarak nitelendirmektedir (Pandey vd., 2025, Bölüm 6.1). RoBERTa'nın tekrarlar arasındaki standart sapmaları da dikkat çekicidir. Tablo 7'de RoBERTa'nın Builder için F1 değeri 1 ± 0,19, Factory Method için 0,82 ± 0,31 olarak verilmektedir. Yani ortalaması en yüksek model, deneyden deneye en fazla dalgalanan modellerden biridir.
+Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer ise CodeT5'e (0,082) ve Code2Vec'e (0,081) aittir. Yazarlar bu nedenle CodeBERT'i "en güvenilir" model olarak nitelendirmektedir (Pandey vd., 2025, Bölüm 6.1). RoBERTa'nın tekrarlar arasındaki standart sapmaları da dikkat çekicidir. Makalenin Tablo 7'sinde RoBERTa'nın Builder için F1 değeri 1 ± 0,19, Factory Method için 0,82 ± 0,31 olarak verilmektedir. Yani ortalaması en yüksek model, deneyden deneye en fazla dalgalanan modellerden biridir.
 
 **İstatistiksel anlamlılık.** Yazarlar modellerin F1 skorlarını t-testleriyle karşılaştırmış ve anlamlılık düzeyini α = 0,05 olarak belirlemiştir.
 
@@ -251,7 +253,7 @@ Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer
 | CodeT5 | 0,3118 | 0,7580 | Anlamlı fark yok |
 | RoBERTa | −1,9610 | 0,0621 | Anlamlı fark yok |
 
-Tüm p değerleri 0,05'in üzerindedir. Bu nedenle sıfır hipotezi reddedilememekte ve yazarlar modeller arasında istatistiksel olarak anlamlı bir fark bulunmadığı sonucuna varmaktadır. RoBERTa'nın p değeri (0,0621) eşiğe en yakın değerdir. Makale, Tablo 9'daki her satırda bir modelin tam olarak neyle karşılaştırıldığını açık biçimde belirtmemektedir. Bu belirsizlik Bölüm 7'de tartışılmaktadır.
+Tüm p değerleri 0,05'in üzerindedir. Bu nedenle sıfır hipotezi reddedilememekte ve yazarlar modeller arasında istatistiksel olarak anlamlı bir fark bulunmadığı sonucuna varmaktadır. RoBERTa'nın p değeri (0,0621) eşiğe en yakın değerdir. Makale, kendi Tablo 9'undaki her satırda bir modelin tam olarak neyle karşılaştırıldığını açık biçimde belirtmemektedir. Bu belirsizlik Bölüm 7'de tartışılmaktadır.
 
 **AS1'in yanıtı.** Makalenin bulgularına göre tanımlayıcı istatistikler açısından **en iyi model RoBERTa'dır** (ortalama F1 = 0,91). Ancak iki önemli kayıt vardır:
 
@@ -312,11 +314,11 @@ Tablo 9'a göre dil modelleri beş desenden yalnızca birinde (Builder) en yüks
 
 Bu testte her desen için önceki yöntemlerin en iyi değeri ile dil modellerinin en iyi değeri eşleştirilmiştir. Üç ölçütte de p > 0,05 olduğundan yazarlar önceki yöntemlerle dil modelleri arasında anlamlı bir fark bulunmadığı sonucuna varmaktadır (Pandey vd., 2025, Bölüm 6.3).
 
-**Makale içindeki tutarsızlık.** AS2.1'in özet kutusunda iki ifade makalenin geri kalanıyla çelişmektedir. Kutuda dil modellerinin "beş desenin ikisinde" daha yüksek F1 verdiği yazılmaktadır. Oysa hem Tablo 12 hem de 6.3. bölümün metni bu sayıyı **bir** olarak vermektedir. Aynı kutu, istatistiksel analizin farkın "anlamlı" olduğunu gösterdiğini söylemektedir. Oysa Tablo 13 ve metin farkın **anlamlı olmadığını** açıkça raporlamaktadır. Ayrıca 6.3. bölümün metninde dil modellerinin "kalan dört desende" ikinci sırada olduğu yazılmaktadır. Ancak aynı bölümde Factory Method için dil modellerinin ilk ikiye giremediği de belirtilmektedir. Tablo 12'ye göre doğru sayı üçtür. Bu raporda tablolar ve ayrıntılı metin esas alınmıştır.
+**Makale içindeki tutarsızlık.** AS2.1'in özet kutusunda iki ifade makalenin geri kalanıyla çelişmektedir. Kutuda dil modellerinin "beş desenin ikisinde" daha yüksek F1 verdiği yazılmaktadır. Oysa hem makalenin Tablo 12'si hem de 6.3. bölümün metni bu sayıyı **bir** olarak vermektedir. Aynı kutu, istatistiksel analizin farkın "anlamlı" olduğunu gösterdiğini söylemektedir. Oysa makalenin Tablo 13'ü ve metin farkın **anlamlı olmadığını** açıkça raporlamaktadır. Ayrıca 6.3. bölümün metninde dil modellerinin "kalan dört desende" ikinci sırada olduğu yazılmaktadır. Ancak aynı bölümde Factory Method için dil modellerinin ilk ikiye giremediği de belirtilmektedir. Makalenin Tablo 12'sine göre doğru sayı üçtür. Bu raporda tablolar ve ayrıntılı metin esas alınmıştır.
 
 **AS2.1'in yanıtı.** Dil modeli tabanlı yaklaşım, bu beş desen için önceki en iyi yöntemlerle **istatistiksel olarak ayırt edilemeyen** bir performans göstermektedir. Tanımlayıcı düzeyde ise önceki yöntemler beş desenin dördünde öndedir. Dil modelleri yalnızca Builder deseninde açık bir üstünlük sağlamaktadır. Yazarlar yaklaşımın asıl avantajını performanstan çok **uygulama kolaylığında** görmektedir: Desene özgü kurallara, kapsamlı etiketli veriye ve kodun derlenebilir olmasına gerek duyulmamaktadır (Pandey vd., 2025, Bölüm 1 ve 7).
 
-**Hesaplama maliyeti.** Makale, karşılaştırmayı tamamlayan bir bilgi olarak hesaplama sürelerini de raporlamaktadır. RoBERTa, ince ayar süresi en kısa olan modeldir (desen başına yaklaşık 5 ile 7 saniye). CodeGPT ve CodeT5 ise bazı desenlerde 90 ile 106 saniyeye kadar çıkmaktadır (Tablo 15). Görülmemiş bir örnek için tahmin süresi RoBERTa ve CodeT5'te bir saniyenin altında, CodeGPT'de ise 6,81 ile 9,37 saniye arasındadır (Tablo 16). Yazarlar, Bernardi ve arkadaşlarının (2014) yöntemlerinde tespit sürelerinin yaklaşık 78 ile 1.402 saniye arasında olduğunu aktararak dil modeli yaklaşımının pratikte daha hızlı olabileceğini belirtmektedir (Pandey vd., 2025, Bölüm 6.5).
+**Hesaplama maliyeti.** Makale, karşılaştırmayı tamamlayan bir bilgi olarak hesaplama sürelerini de raporlamaktadır. RoBERTa, ince ayar süresi en kısa olan modeldir (desen başına yaklaşık 5 ile 7 saniye). CodeGPT ve CodeT5 ise bazı desenlerde 90 ile 106 saniyeye kadar çıkmaktadır (Pandey vd., 2025, Tablo 15). Görülmemiş bir örnek için tahmin süresi RoBERTa ve CodeT5'te bir saniyenin altında, CodeGPT'de ise 6,81 ile 9,37 saniye arasındadır (Pandey vd., 2025, Tablo 16). Yazarlar, Bernardi ve arkadaşlarının (2014) yöntemlerinde tespit sürelerinin yaklaşık 78 ile 1.402 saniye arasında olduğunu aktararak dil modeli yaklaşımının pratikte daha hızlı olabileceğini belirtmektedir (Pandey vd., 2025, Bölüm 6.5).
 
 ### 4.5. AS3 ve AS3.1: Sınıflandırma tutarlılığı ve etkileyen faktörler
 
@@ -339,7 +341,7 @@ Tablo 11'den çıkan başlıca sonuçlar şunlardır:
 - **Singleton**, tutarlılık açısından en sorunlu desendir. 24 dosyanın 11'i her zaman ya da çoğunlukla yanlış sınıflandırılmıştır (1 + 10). Yazarlar da Singleton örneklerinin yaklaşık yarısının tutarsız veya kısmen tutarsız sınıflandırıldığını belirtmektedir (Pandey vd., 2025, Bölüm 7).
 - **Factory Method**'da 2 dosya her zaman doğru, 2 dosya her zaman yanlış sınıflandırılmıştır.
 
-Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosya sayısı bir yerde "16'da 6" olarak verilmektedir. Tablo 14 ve aynı bölümün ilerleyen kısmı ise bu sayıyı 5 olarak vermektedir (Abstract Factory (7) ile (11) arası). Bu raporda tablodaki değer esas alınmıştır.
+Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosya sayısı bir yerde "16'da 6" olarak verilmektedir. Makalenin Tablo 14'ü ve aynı bölümün ilerleyen kısmı ise bu sayıyı 5 olarak vermektedir (Abstract Factory (7) ile (11) arası). Bu raporda tablodaki değer esas alınmıştır.
 
 **AS3.1: Tutarsızlığa yol açan faktörler.** Yazarlar her zaman doğru ya da her zaman yanlış sınıflandırılan dosyaları tek tek inceleyerek şu faktörleri belirlemiştir (Pandey vd., 2025, Bölüm 6.4 ve 7):
 
@@ -358,6 +360,8 @@ Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosy
 İnceleme sırasında makalenin metni, tabloları ve özet kutuları arasında aşağıdaki farklılıklar tespit edilmiştir. Bu farklılıkların çoğu ana sonucu (RoBERTa'nın en yüksek ortalamaya sahip olması ve farkların anlamlı olmaması) değiştirmemektedir. Ancak bir akademik incelemede belirtilmeleri gerekir.
 
 **Tablo 12.** Makalede tespit edilen raporlama farklılıkları
+
+Bu tablodaki bölüm ve tablo numaralarının tamamı makaleye aittir.
 
 | Konu | Bir yerde | Başka bir yerde |
 | --- | --- | --- |
@@ -515,7 +519,7 @@ Tasarım deseni tanıma problemi bu çeşitlilikten doğar. Desenler çoğu zama
 
 **Çalışmanın özü.** Tsantalis ve arkadaşları (2006), tasarım deseni tespitini bir **grafik benzerliği problemi** olarak ele almıştır. Hem incelenen sistem hem de aranan desen, sınıflar arasındaki ilişkileri (kalıtım, ilişkilendirme, soyut sınıf olma, nesne oluşturma gibi) gösteren matrislerle temsil edilmektedir. Ardından grafik köşeleri arasındaki benzerlik puanlaması kullanılarak sistemdeki hangi sınıfların desendeki hangi rollere karşılık geldiği hesaplanmaktadır. Bu yaklaşımın önemli bir özelliği, desenin tam olarak ders kitabındaki biçimiyle uygulanmadığı, değiştirilmiş örnekleri de belirli ölçüde yakalayabilmesidir.
 
-**Ana makaledeki yeri.** Pandey ve arkadaşları (2025, Bölüm 2.1) bu çalışmanın P-MARt'tan üç projeyle Singleton, Factory Method ve Prototype desenleri üzerinde değerlendirildiğini ve Java projelerinde %95,9 F1 skoruna ulaştığını aktarmaktadır. Yazarlara göre yöntem birçok desen için %100 duyarlılık sağlamakta, ancak kapsamlı bir ön işleme gerektirmektedir (Pandey vd., 2025, Bölüm 1). Karşılaştırma tablolarında DPD, Prototype ve Singleton desenlerinde 1,00 kesinlik ve 1,00 duyarlılık ile en iyi sonucu veren yöntemdir (Tablo 10 ve 11).
+**Ana makaledeki yeri.** Pandey ve arkadaşları (2025, Bölüm 2.1) bu çalışmanın P-MARt'tan üç projeyle Singleton, Factory Method ve Prototype desenleri üzerinde değerlendirildiğini ve Java projelerinde %95,9 F1 skoruna ulaştığını aktarmaktadır. Yazarlara göre yöntem birçok desen için %100 duyarlılık sağlamakta, ancak kapsamlı bir ön işleme gerektirmektedir (Pandey vd., 2025, Bölüm 1). Karşılaştırma tablolarında DPD, Prototype ve Singleton desenlerinde 1,00 kesinlik ve 1,00 duyarlılık ile en iyi sonucu veren yöntemdir (Pandey vd., 2025, Tablo 10 ve 11).
 
 **Bıraktığı sınırlılık.** Grafik tabanlı yaklaşım, programın yapısının eksiksiz biçimde çıkarılabilmesine dayanır. Bu da genellikle kodun ayrıştırılabilir, çoğu durumda derlenebilir olmasını ve her desen için yapısal bir tanımın elle hazırlanmasını gerektirir. Pandey ve arkadaşları (2025) tam da bu noktayı hedef almaktadır: Sürekli entegrasyon süreçlerinde derlenemeyen kod parçalarından AST çıkarmak güçtür.
 
@@ -529,7 +533,7 @@ Bu yaklaşımlar desene özgü kuralları bir ölçüde veriden öğrenmektedir.
 
 **Çalışmanın özü.** Barbudo ve arkadaşları (2021), GEML adını verdikleri **dilbilgisi tabanlı evrimsel makine öğrenmesi** yaklaşımını önermiştir. Bu yaklaşımda evrimsel bir algoritma, yazılımın çeşitli özelliklerinden yararlanarak desenleri tanımlayan kuralları üretmektedir. Üretilen kurallar daha sonra kural tabanlı bir sınıflandırıcıda kullanılmaktadır (Pandey vd., 2025, Bölüm 2.1). Böylece kurallar insan tarafından yazılmamakta, veriden öğrenilmektedir. Bununla birlikte kurallar okunabilir biçimde kalmaktadır.
 
-**Ana makaledeki yeri.** GEML, P-MARt'taki Java programlarında yaygın 15 desen üzerinde 0,56 ile 1 arasında F1 skorlarına ulaşmıştır. Pandey ve arkadaşları (2025) desen seçiminde kısmen bu çalışmadan esinlendiklerini belirtmektedir. Karşılaştırma tablolarında GEML, Singleton (0,94) ve Factory Method (0,84) desenlerinde en yüksek iki F1 değeri arasında yer almaktadır (Tablo 12).
+**Ana makaledeki yeri.** GEML, P-MARt'taki Java programlarında yaygın 15 desen üzerinde 0,56 ile 1 arasında F1 skorlarına ulaşmıştır. Pandey ve arkadaşları (2025) desen seçiminde kısmen bu çalışmadan esinlendiklerini belirtmektedir. Karşılaştırma tablolarında GEML, Singleton (0,94) ve Factory Method (0,84) desenlerinde en yüksek iki F1 değeri arasında yer almaktadır (Pandey vd., 2025, Tablo 12).
 
 **Bıraktığı sınırlılık ve devraldığı güç.** GEML'in en önemli üstünlüğü **açıklanabilirliktir**. Ürettiği kurallar bir sınıflandırma kararının gerekçesini kullanıcıya gösterebilmektedir. Pandey ve arkadaşları (2025, Bölüm 7) da kendi yaklaşımlarının bu özelliği taşımadığını açıkça kabul etmektedir. Öte yandan GEML de etiketli veriye ve yazılımın yapısal özelliklerinin çıkarılmasına dayanmaktadır.
 
@@ -544,7 +548,7 @@ Bu modellerin DPR açısından önemi, desene özgü özellikleri elle tanımlam
 
 ### 6.6. Beşinci dönem: Dil modelleriyle tasarım deseni tanıma (Chand vd., 2023 ve sonrası)
 
-Dil modellerinin DPR'de kullanılması oldukça yenidir. Ana makalenin aktardığına göre Parthasarathy ve arkadaşları (2022), C++ ile yazılmış endüstriyel denetleyici-işleyici desenlerinde ön eğitimli bir modelle 0,473 ile 0,85 arasında F1 değerleri elde etmiştir. Aynı araştırma grubunun 2023 ve 2024 çalışmaları da otomotiv alanındaki C++ kodları ve küçük Singleton örnekleri üzerinde yapılmıştır (Pandey vd., 2025, Bölüm 2.1).
+Dil modellerinin DPR'de kullanılması oldukça yenidir. Parthasarathy ve arkadaşları (2022, akt. Pandey vd., 2025), C++ ile yazılmış endüstriyel denetleyici-işleyici desenlerinde ön eğitimli bir modelle 0,473 ile 0,85 arasında F1 değerleri elde etmiştir. Aynı araştırma grubunun 2023 ve 2024 çalışmaları da otomotiv alanındaki C++ kodları ve küçük Singleton örnekleri üzerinde yapılmıştır (Pandey vd., 2025, Bölüm 2.1).
 
 **Chand ve arkadaşları (2023): Doğrudan öncül.** Bu çalışma, incelenen makalenin doğrudan öncülüdür ve iki makalenin yazar kadrosu büyük ölçüde aynıdır. Chand ve arkadaşları (2023), kelime tabanlı bir model olan Word2Vec ile AST tabanlı bir model olan Code2Vec'i iki otomotiv kod tabanında (AndroidAuto ve GENIVI) ön eğitime tabi tutmuştur. Ardından modeller k-means kümeleme ile Singleton, Prototype ve Builder desenlerini içeren küçük açık kaynak örnekler üzerinde değerlendirilmiştir. Code2Vec ortalama 0,78 F1 skoruyla Word2Vec'i (0,69) geride bırakmıştır (Pandey vd., 2025, Bölüm 1 ve 3.2).
 
@@ -628,7 +632,7 @@ Bu bölümde makalenin güçlü yönleri ve sınırlılıkları bilimsel açıda
 **İnceleme yazarının değerlendirmesi:**
 
 - **Terim kullanımı:** Çalışmada kullanılan modellerin büyük kısmı, bugünkü anlamıyla "büyük dil modeli" olarak adlandırılan modellerden çok daha küçüktür (yaklaşık 100 ile 125 milyon parametre). Code2Vec ise dönüştürücü tabanlı bir dil modeli bile değildir. Yazarlar GPT-4 gibi yalnızca arayüz üzerinden erişilebilen modelleri ölçütlerine uymadığı için dışarıda bırakmıştır (Pandey vd., 2025, Bölüm 5.1). Bu gerekçe deney tasarımı açısından anlaşılırdır. Ancak makalenin başlığı okuyucuda sohbet tabanlı modern büyük dil modellerinin değerlendirildiği izlenimini uyandırabilir. Sonuçlar, bu tür modellerin DPR başarısı hakkında doğrudan bilgi vermemektedir.
-- **Model sürümlerinde raporlama tutarsızlığı:** Makalenin dipnotlarında modeller `microsoft/codebert-base`, `AISE-TUDelft/CodeGPT-Multilingual` ve `Salesforce/codet5-base` olarak verilmektedir. Deney ayarlarını gösteren Tablo 4'te ise CodeBERT için `roberta-base`, CodeT5 için `t5-small` ve CodeGPT için `gpt2` sürümleri yazılmaktadır. Bu fark yalnızca bir yazım hatası olabilir. Ancak Tablo 4 doğruysa CodeBERT ile RoBERTa aynı temel modeli kullanıyor demektir. Bu da "genel amaçlı RoBERTa, koda özgü CodeBERT'ten daha iyi" yorumunu doğrudan etkiler. Makaledeki bilgilerle hangi sürümlerin kullanıldığı kesin olarak belirlenememektedir. Yeniden üretim paketinin incelenmesi bu belirsizliği giderebilir.
+- **Model sürümlerinde raporlama tutarsızlığı:** Makalenin dipnotlarında modeller `microsoft/codebert-base`, `AISE-TUDelft/CodeGPT-Multilingual` ve `Salesforce/codet5-base` olarak verilmektedir. Deney ayarlarını gösteren makalenin Tablo 4'ünde ise CodeBERT için `roberta-base`, CodeT5 için `t5-small` ve CodeGPT için `gpt2` sürümleri yazılmaktadır. Bu fark yalnızca bir yazım hatası olabilir. Ancak makalenin Tablo 4'ü doğruysa CodeBERT ile RoBERTa aynı temel modeli kullanıyor demektir. Bu da "genel amaçlı RoBERTa, koda özgü CodeBERT'ten daha iyi" yorumunu doğrudan etkiler. Makaledeki bilgilerle hangi sürümlerin kullanıldığı kesin olarak belirlenememektedir. Yeniden üretim paketinin incelenmesi bu belirsizliği giderebilir.
 - **RoBERTa'nın üstünlüğünün açıklanması:** Yazarlar RoBERTa'nın başarısını "beklenmedik" olarak nitelendirmekte ve bunu modelin geniş metin verisinde tasarım desenleri hakkında bilgi edinmiş olmasıyla açıklamaya çalışmaktadır (Pandey vd., 2025, Bölüm 6.1 ve 7). Bu açıklama bir varsayım olarak kalmakta, deneysel olarak sınanmamaktadır. AS3.1'in bulgularıyla birlikte düşünüldüğünde, genel amaçlı bir doğal dil modelinin desen adlarına ve tanımlayıcı isimlere dayanarak başarılı olması da olası bir açıklamadır. Tanımlayıcı adlarının anlamsız adlarla değiştirildiği bir kontrol deneyi bu iki açıklamayı birbirinden ayırabilirdi.
 
 ### 7.5. Gömme vektörü + k-NN yaklaşımının avantajları ve sınırlılıkları
@@ -639,7 +643,7 @@ Bu bölümde makalenin güçlü yönleri ve sınırlılıkları bilimsel açıda
 
 **İnceleme yazarının değerlendirmesi:**
 
-- **"İnce ayar" kavramının belirsizliği:** Makalede k-NN uygulaması "ince ayar" olarak adlandırılmaktadır. Algoritma 1'de modelin parametrelerinin yanlış sınıflandırma hatasını en aza indirecek biçimde gradyan ile güncellendiği yazılmaktadır (Pandey vd., 2025, Bölüm 4.2.1). Tablo 4'te ise öğrenme oranı ve yığın boyutu gibi hiperparametreler verilmektedir. Oysa k-NN parametrik olmayan bir yöntemdir ve gradyan tabanlı bir eğitim içermez. Eğer dil modelinin ağırlıkları gerçekten güncellendiyse bu, yöntemin "ek eğitim olmadan" kullanıldığı iddiasıyla tam olarak örtüşmez. Eğer güncellenmediyse öğrenme oranlarının neden verildiği açık değildir. Bu belirsizlik, yöntemin tam olarak yeniden üretilebilmesini güçleştirmektedir.
+- **"İnce ayar" kavramının belirsizliği:** Makalede k-NN uygulaması "ince ayar" olarak adlandırılmaktadır. Algoritma 1'de modelin parametrelerinin yanlış sınıflandırma hatasını en aza indirecek biçimde gradyan ile güncellendiği yazılmaktadır (Pandey vd., 2025, Bölüm 4.2.1). Makalenin Tablo 4'ünde ise öğrenme oranı ve yığın boyutu gibi hiperparametreler verilmektedir. Oysa k-NN parametrik olmayan bir yöntemdir ve gradyan tabanlı bir eğitim içermez. Eğer dil modelinin ağırlıkları gerçekten güncellendiyse bu, yöntemin "ek eğitim olmadan" kullanıldığı iddiasıyla tam olarak örtüşmez. Eğer güncellenmediyse öğrenme oranlarının neden verildiği açık değildir. Bu belirsizlik, yöntemin tam olarak yeniden üretilebilmesini güçleştirmektedir.
 - **Dosya vektörünün ortalama ile oluşturulması:** Yazarlar, büyük dosyalarda satır gömmelerinin ortalaması alınırken bilginin kaybolabileceğini belirtmektedir (Pandey vd., 2025, Bölüm 6.4). Bu, yöntemin yapısal bir sınırlılığıdır. Dönüştürücü modellerin genellikle 512 belirteçlik bir girdi sınırı vardır. Binlerce satırlık bir dosyada desene ait birkaç satır, ortalama vektörde neredeyse görünmez hâle gelebilir. Singleton'daki düşük başarının bir kısmı bu durumla açıklanabilir. Desenle ilgili sınıf veya yöntemlerin seçilerek temsil edilmesi bu sorunu azaltabilir.
 - **Yalnızca k = 3'ün denenmesi:** Yazarlar k = 3 seçimini gerekçelendirmiştir. Ancak farklı k değerleriyle bir duyarlılık analizi yapılmamıştır. Az sayıda örnekle çalışırken k değerinin sonuçlar üzerindeki etkisi büyük olabilir.
 
@@ -651,7 +655,7 @@ Bu bölümde makalenin güçlü yönleri ve sınırlılıkları bilimsel açıda
 - **Düşük istatistiksel güç:** Önceki yöntemlerle karşılaştırma beş desen üzerinden yapılmaktadır. Yani eşleştirilmiş t-testi en fazla beş çift gözlemle yürütülmektedir. Bu kadar az gözlemle yapılan bir testin gerçek farkları yakalama olasılığı düşüktür. Bu koşullarda "anlamlı fark yok" sonucu beklenen bir sonuçtur ve güçlü bir kanıt sayılmamalıdır.
 - **"En iyiyle en iyi" karşılaştırması:** Her desen için dil modelleri içinden en iyi değer ile önceki yöntemler içinden en iyi değer karşılaştırılmıştır (Pandey vd., 2025, Bölüm 6.3). Beş dil modeli arasından her desende en iyisinin seçilmesi, dil modeli tarafının sonucunu iyimser yönde etkiler. Çünkü pratikte tek bir model seçilir ve bu model her desende en iyi olmayabilir. Örneğin RoBERTa Factory Method'da 0,78 F1 değeri almıştır.
 - **Karşılaştırılan sonuçların farklı deney koşullarından gelmesi:** Makalede önceki yöntemlerin aynı veri ayrımıyla yeniden çalıştırıldığına ilişkin bir ifade yoktur. Değerler büyük olasılıkla ilgili yayınlardan aktarılmıştır. Bu durumda karşılaştırılan sonuçlar farklı proje alt kümeleri, farklı etiketleme kararları ve farklı değerlendirme protokolleriyle elde edilmiş olabilir. Ayrıca bazı yöntemler için bazı desenlerde değer bulunmamaktadır (N/A). Bu koşullar karşılaştırmanın dikkatle yorumlanmasını gerektirir.
-- **Tablo 9'daki testin belirsizliği:** Modeller arası karşılaştırmayı gösteren tabloda her model için tek bir t istatistiği ve p değeri verilmektedir. Ancak her modelin neyle karşılaştırıldığı açıkça belirtilmemektedir. Çoklu karşılaştırma için bir düzeltme (örneğin Bonferroni) yapılıp yapılmadığı da açıklanmamıştır. Bu bilgiler olmadan testin tam olarak neyi sınadığını değerlendirmek güçtür.
+- **Makalenin Tablo 9'undaki testin belirsizliği:** Modeller arası karşılaştırmayı gösteren tabloda her model için tek bir t istatistiği ve p değeri verilmektedir. Ancak her modelin neyle karşılaştırıldığı açıkça belirtilmemektedir. Çoklu karşılaştırma için bir düzeltme (örneğin Bonferroni) yapılıp yapılmadığı da açıklanmamıştır. Bu bilgiler olmadan testin tam olarak neyi sınadığını değerlendirmek güçtür.
 - **Raporlama tutarsızlıkları:** Bölüm 4.6'da listelenen farklılıklar (RoBERTa için 0,91 ve 0,90, CodeGPT için 0,79 ve 0,77, özet kutusunda farkın "anlamlı" olarak verilmesi gibi) ana sonuçları değiştirmemektedir. Ancak özellikle AS2.1 özet kutusundaki çelişki, yalnızca özet kutularını okuyan bir okuyucuyu yanıltabilecek niteliktedir.
 
 ### 7.7. Sonuçların genellenebilirliği
@@ -752,4 +756,4 @@ Zanoni, M., Arcelli Fontana, F., & Stella, F. (2015). On applying machine learni
 
 ### Ana makale üzerinden aktarılan çalışmalar
 
-Aşağıdaki çalışmalara raporda yalnızca Pandey ve arkadaşlarının (2025) aktarımı üzerinden değinilmiştir. Bu nedenle metin içinde "Pandey vd., 2025" atfıyla birlikte anılmışlardır ve özgün kaynakları bu raporda ayrıca incelenmemiştir: Moreira vd. (2022), Parthasarathy vd. (2022), Rahman vd. (2023), Rasool ve Mäder (2014).
+Aşağıdaki çalışmalara raporda yalnızca Pandey ve arkadaşlarının (2025) aktarımı üzerinden değinilmiştir. APA 7 kuralına uygun olarak metin içinde "akt. Pandey vd., 2025" biçiminde ikincil kaynak olarak gösterilmişlerdir ve kaynakçaya ayrıca eklenmemişlerdir: Moreira vd. (2022), Parthasarathy vd. (2022), Rahman vd. (2023), Rasool ve Mäder (2014).
