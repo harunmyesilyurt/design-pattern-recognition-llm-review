@@ -36,9 +36,9 @@ Silhouette skorlarının tamamı sıfıra çok yakındır ve üç model için ne
 
 Tablo 5'e göre RoBERTa üç ölçütte de en yüksek ortalamaya sahiptir. CodeGPT ikinci, CodeBERT üçüncü sıradadır. Makalenin özetinde verilen 0,91 (RoBERTa), 0,79 (CodeGPT) ve 0,77 (CodeBERT) değerleri bu tabloyla örtüşmektedir. CodeT5'in kesinliği yüksek (0,81) fakat duyarlılığı düşüktür (0,73). Bu durum, modelin "desen var" dediğinde çoğunlukla haklı olduğunu, ancak deseni içeren dosyaların önemli bir kısmını kaçırdığını göstermektedir. Code2Vec ise tüm ölçütlerde en düşük değerleri almıştır.
 
-**RoBERTa'nın F1 değerine ilişkin raporlama farkı.** RoBERTa'nın ortalama F1 değeri makalenin özetinde, 6.1. bölümünde ve Tablo 7, 8 ve 12'de **0,91** olarak verilmektedir. Buna karşılık önceki yöntemlerle karşılaştırmanın yapıldığı 6.3. bölümün metninde aynı değer **0,90** olarak yazılmıştır. Bu bölümde değerin "Tablo 2'nin son satırında" gösterildiği belirtilmektedir. Oysa Tablo 2 veri kümesini tanıtan tablodur ve bu atıf da bir yazım hatası olarak görünmektedir. İnceleme sırasında yapılan basit bir hesaplama farkın kaynağına ilişkin bir ipucu vermektedir. Tablo 7'deki desen bazlı RoBERTa F1 değerlerinin aritmetik ortalaması yaklaşık 0,90'dır (0,92 + 1 + 0,82 + 0,86 + 0,91 = 4,51; 4,51 / 5 ≈ 0,90). Tablo 8 ve 12'deki desen değerlerinin ortalaması ise yaklaşık 0,89'dur. Makale "ortalama" değerinin desen ortalamalarından mı yoksa tekrarlar üzerinden mi hesaplandığını açıklamamaktadır. Bu nedenle bu raporda RoBERTa için **makalenin ana bulgusu olarak 0,91** kullanılmakta, ancak 0,90 değerinin de makalede raporlandığı not edilmektedir.
+**RoBERTa'nın F1 değerine ilişkin raporlama farkı.** RoBERTa'nın ortalama F1 değeri makalenin özetinde, 6.1. bölümünde ve Tablo 7, 8 ve 12'sinde **0,91** olarak verilmektedir. Buna karşılık önceki yöntemlerle karşılaştırmanın yapıldığı 6.3. bölümün metninde aynı değer **0,90** olarak yazılmıştır. Bu bölümde değerin "Tablo 2'nin son satırında" gösterildiği belirtilmektedir. Oysa makalenin Tablo 2'si veri kümesini tanıtan tablodur ve bu atıf da bir yazım hatası olarak görünmektedir. İnceleme sırasında yapılan basit bir hesaplama farkın kaynağına ilişkin bir ipucu vermektedir. Makalenin Tablo 7'sindeki desen bazlı RoBERTa F1 değerlerinin aritmetik ortalaması yaklaşık 0,90'dır (0,92 + 1 + 0,82 + 0,86 + 0,91 = 4,51; 4,51 / 5 ≈ 0,90). Makalenin Tablo 8 ve 12'sindeki desen değerlerinin ortalaması ise yaklaşık 0,89'dur. Makale "ortalama" değerinin desen ortalamalarından mı yoksa tekrarlar üzerinden mi hesaplandığını açıklamamaktadır. Bu nedenle bu raporda RoBERTa için **makalenin ana bulgusu olarak 0,91** kullanılmakta, ancak 0,90 değerinin de makalede raporlandığı not edilmektedir.
 
-**Değişkenlik.** En yüksek ortalama tek başına yeterli bir ölçüt değildir. Makalede her modelin desenler arasındaki F1 standart sapması da raporlanmıştır (Tablo 6 ve 8).
+**Değişkenlik.** En yüksek ortalama tek başına yeterli bir ölçüt değildir. Makalede her modelin desenler arasındaki F1 standart sapması da raporlanmıştır (Pandey vd., 2025, Tablo 6 ve 8).
 
 **Tablo 6.** Modellerin desen bazında F1 skorları ve desenler arası standart sapma (Pandey vd., 2025, Tablo 8)
 
@@ -52,7 +52,7 @@ Tablo 5'e göre RoBERTa üç ölçütte de en yüksek ortalamaya sahiptir. CodeG
 | **Model ort.** | 0,70 | 0,77 | 0,79 | 0,76 | 0,91 | – | – |
 | **Std. sapma** | 0,081 | **0,025** | 0,066 | 0,082 | 0,074 | – | – |
 
-Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer ise CodeT5'e (0,082) ve Code2Vec'e (0,081) aittir. Yazarlar bu nedenle CodeBERT'i "en güvenilir" model olarak nitelendirmektedir (Pandey vd., 2025, Bölüm 6.1). RoBERTa'nın tekrarlar arasındaki standart sapmaları da dikkat çekicidir. Tablo 7'de RoBERTa'nın Builder için F1 değeri 1 ± 0,19, Factory Method için 0,82 ± 0,31 olarak verilmektedir. Yani ortalaması en yüksek model, deneyden deneye en fazla dalgalanan modellerden biridir.
+Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer ise CodeT5'e (0,082) ve Code2Vec'e (0,081) aittir. Yazarlar bu nedenle CodeBERT'i "en güvenilir" model olarak nitelendirmektedir (Pandey vd., 2025, Bölüm 6.1). RoBERTa'nın tekrarlar arasındaki standart sapmaları da dikkat çekicidir. Makalenin Tablo 7'sinde RoBERTa'nın Builder için F1 değeri 1 ± 0,19, Factory Method için 0,82 ± 0,31 olarak verilmektedir. Yani ortalaması en yüksek model, deneyden deneye en fazla dalgalanan modellerden biridir.
 
 **İstatistiksel anlamlılık.** Yazarlar modellerin F1 skorlarını t-testleriyle karşılaştırmış ve anlamlılık düzeyini α = 0,05 olarak belirlemiştir.
 
@@ -66,7 +66,7 @@ Desenler arası en düşük standart sapma CodeBERT'e (0,025), en yüksek değer
 | CodeT5 | 0,3118 | 0,7580 | Anlamlı fark yok |
 | RoBERTa | −1,9610 | 0,0621 | Anlamlı fark yok |
 
-Tüm p değerleri 0,05'in üzerindedir. Bu nedenle sıfır hipotezi reddedilememekte ve yazarlar modeller arasında istatistiksel olarak anlamlı bir fark bulunmadığı sonucuna varmaktadır. RoBERTa'nın p değeri (0,0621) eşiğe en yakın değerdir. Makale, Tablo 9'daki her satırda bir modelin tam olarak neyle karşılaştırıldığını açık biçimde belirtmemektedir. Bu belirsizlik Bölüm 7'de tartışılmaktadır.
+Tüm p değerleri 0,05'in üzerindedir. Bu nedenle sıfır hipotezi reddedilememekte ve yazarlar modeller arasında istatistiksel olarak anlamlı bir fark bulunmadığı sonucuna varmaktadır. RoBERTa'nın p değeri (0,0621) eşiğe en yakın değerdir. Makale, kendi Tablo 9'undaki her satırda bir modelin tam olarak neyle karşılaştırıldığını açık biçimde belirtmemektedir. Bu belirsizlik Bölüm 7'de tartışılmaktadır.
 
 **AS1'in yanıtı.** Makalenin bulgularına göre tanımlayıcı istatistikler açısından **en iyi model RoBERTa'dır** (ortalama F1 = 0,91). Ancak iki önemli kayıt vardır:
 
@@ -127,11 +127,11 @@ Tablo 9'a göre dil modelleri beş desenden yalnızca birinde (Builder) en yüks
 
 Bu testte her desen için önceki yöntemlerin en iyi değeri ile dil modellerinin en iyi değeri eşleştirilmiştir. Üç ölçütte de p > 0,05 olduğundan yazarlar önceki yöntemlerle dil modelleri arasında anlamlı bir fark bulunmadığı sonucuna varmaktadır (Pandey vd., 2025, Bölüm 6.3).
 
-**Makale içindeki tutarsızlık.** AS2.1'in özet kutusunda iki ifade makalenin geri kalanıyla çelişmektedir. Kutuda dil modellerinin "beş desenin ikisinde" daha yüksek F1 verdiği yazılmaktadır. Oysa hem Tablo 12 hem de 6.3. bölümün metni bu sayıyı **bir** olarak vermektedir. Aynı kutu, istatistiksel analizin farkın "anlamlı" olduğunu gösterdiğini söylemektedir. Oysa Tablo 13 ve metin farkın **anlamlı olmadığını** açıkça raporlamaktadır. Ayrıca 6.3. bölümün metninde dil modellerinin "kalan dört desende" ikinci sırada olduğu yazılmaktadır. Ancak aynı bölümde Factory Method için dil modellerinin ilk ikiye giremediği de belirtilmektedir. Tablo 12'ye göre doğru sayı üçtür. Bu raporda tablolar ve ayrıntılı metin esas alınmıştır.
+**Makale içindeki tutarsızlık.** AS2.1'in özet kutusunda iki ifade makalenin geri kalanıyla çelişmektedir. Kutuda dil modellerinin "beş desenin ikisinde" daha yüksek F1 verdiği yazılmaktadır. Oysa hem makalenin Tablo 12'si hem de 6.3. bölümün metni bu sayıyı **bir** olarak vermektedir. Aynı kutu, istatistiksel analizin farkın "anlamlı" olduğunu gösterdiğini söylemektedir. Oysa makalenin Tablo 13'ü ve metin farkın **anlamlı olmadığını** açıkça raporlamaktadır. Ayrıca 6.3. bölümün metninde dil modellerinin "kalan dört desende" ikinci sırada olduğu yazılmaktadır. Ancak aynı bölümde Factory Method için dil modellerinin ilk ikiye giremediği de belirtilmektedir. Makalenin Tablo 12'sine göre doğru sayı üçtür. Bu raporda tablolar ve ayrıntılı metin esas alınmıştır.
 
 **AS2.1'in yanıtı.** Dil modeli tabanlı yaklaşım, bu beş desen için önceki en iyi yöntemlerle **istatistiksel olarak ayırt edilemeyen** bir performans göstermektedir. Tanımlayıcı düzeyde ise önceki yöntemler beş desenin dördünde öndedir. Dil modelleri yalnızca Builder deseninde açık bir üstünlük sağlamaktadır. Yazarlar yaklaşımın asıl avantajını performanstan çok **uygulama kolaylığında** görmektedir: Desene özgü kurallara, kapsamlı etiketli veriye ve kodun derlenebilir olmasına gerek duyulmamaktadır (Pandey vd., 2025, Bölüm 1 ve 7).
 
-**Hesaplama maliyeti.** Makale, karşılaştırmayı tamamlayan bir bilgi olarak hesaplama sürelerini de raporlamaktadır. RoBERTa, ince ayar süresi en kısa olan modeldir (desen başına yaklaşık 5 ile 7 saniye). CodeGPT ve CodeT5 ise bazı desenlerde 90 ile 106 saniyeye kadar çıkmaktadır (Tablo 15). Görülmemiş bir örnek için tahmin süresi RoBERTa ve CodeT5'te bir saniyenin altında, CodeGPT'de ise 6,81 ile 9,37 saniye arasındadır (Tablo 16). Yazarlar, Bernardi ve arkadaşlarının (2014) yöntemlerinde tespit sürelerinin yaklaşık 78 ile 1.402 saniye arasında olduğunu aktararak dil modeli yaklaşımının pratikte daha hızlı olabileceğini belirtmektedir (Pandey vd., 2025, Bölüm 6.5).
+**Hesaplama maliyeti.** Makale, karşılaştırmayı tamamlayan bir bilgi olarak hesaplama sürelerini de raporlamaktadır. RoBERTa, ince ayar süresi en kısa olan modeldir (desen başına yaklaşık 5 ile 7 saniye). CodeGPT ve CodeT5 ise bazı desenlerde 90 ile 106 saniyeye kadar çıkmaktadır (Pandey vd., 2025, Tablo 15). Görülmemiş bir örnek için tahmin süresi RoBERTa ve CodeT5'te bir saniyenin altında, CodeGPT'de ise 6,81 ile 9,37 saniye arasındadır (Pandey vd., 2025, Tablo 16). Yazarlar, Bernardi ve arkadaşlarının (2014) yöntemlerinde tespit sürelerinin yaklaşık 78 ile 1.402 saniye arasında olduğunu aktararak dil modeli yaklaşımının pratikte daha hızlı olabileceğini belirtmektedir (Pandey vd., 2025, Bölüm 6.5).
 
 ### 4.5. AS3 ve AS3.1: Sınıflandırma tutarlılığı ve etkileyen faktörler
 
@@ -154,7 +154,7 @@ Tablo 11'den çıkan başlıca sonuçlar şunlardır:
 - **Singleton**, tutarlılık açısından en sorunlu desendir. 24 dosyanın 11'i her zaman ya da çoğunlukla yanlış sınıflandırılmıştır (1 + 10). Yazarlar da Singleton örneklerinin yaklaşık yarısının tutarsız veya kısmen tutarsız sınıflandırıldığını belirtmektedir (Pandey vd., 2025, Bölüm 7).
 - **Factory Method**'da 2 dosya her zaman doğru, 2 dosya her zaman yanlış sınıflandırılmıştır.
 
-Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosya sayısı bir yerde "16'da 6" olarak verilmektedir. Tablo 14 ve aynı bölümün ilerleyen kısmı ise bu sayıyı 5 olarak vermektedir (Abstract Factory (7) ile (11) arası). Bu raporda tablodaki değer esas alınmıştır.
+Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosya sayısı bir yerde "16'da 6" olarak verilmektedir. Makalenin Tablo 14'ü ve aynı bölümün ilerleyen kısmı ise bu sayıyı 5 olarak vermektedir (Abstract Factory (7) ile (11) arası). Bu raporda tablodaki değer esas alınmıştır.
 
 **AS3.1: Tutarsızlığa yol açan faktörler.** Yazarlar her zaman doğru ya da her zaman yanlış sınıflandırılan dosyaları tek tek inceleyerek şu faktörleri belirlemiştir (Pandey vd., 2025, Bölüm 6.4 ve 7):
 
@@ -173,6 +173,8 @@ Makale metninde Abstract Factory için her zaman doğru sınıflandırılan dosy
 İnceleme sırasında makalenin metni, tabloları ve özet kutuları arasında aşağıdaki farklılıklar tespit edilmiştir. Bu farklılıkların çoğu ana sonucu (RoBERTa'nın en yüksek ortalamaya sahip olması ve farkların anlamlı olmaması) değiştirmemektedir. Ancak bir akademik incelemede belirtilmeleri gerekir.
 
 **Tablo 12.** Makalede tespit edilen raporlama farklılıkları
+
+Bu tablodaki bölüm ve tablo numaralarının tamamı makaleye aittir.
 
 | Konu | Bir yerde | Başka bir yerde |
 | --- | --- | --- |
@@ -197,4 +199,3 @@ Makalenin bulguları toplu olarak değerlendirildiğinde, kod gömme vektörleri
 Bernardi, M. L., Cimitile, M., & Di Lucca, G. (2014). Design pattern detection using a DSL-driven graph matching approach. *Journal of Software: Evolution and Process, 26*(12), 1233–1266. https://doi.org/10.1002/smr.1674
 
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
-
