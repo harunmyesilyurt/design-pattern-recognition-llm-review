@@ -20,7 +20,7 @@ Tasarım deseni tanıma problemi bu çeşitlilikten doğar. Desenler çoğu zama
 
 **Çalışmanın özü.** Tsantalis ve arkadaşları (2006), tasarım deseni tespitini bir **grafik benzerliği problemi** olarak ele almıştır. Hem incelenen sistem hem de aranan desen, sınıflar arasındaki ilişkileri (kalıtım, ilişkilendirme, soyut sınıf olma, nesne oluşturma gibi) gösteren matrislerle temsil edilmektedir. Ardından grafik köşeleri arasındaki benzerlik puanlaması kullanılarak sistemdeki hangi sınıfların desendeki hangi rollere karşılık geldiği hesaplanmaktadır. Bu yaklaşımın önemli bir özelliği, desenin tam olarak ders kitabındaki biçimiyle uygulanmadığı, değiştirilmiş örnekleri de belirli ölçüde yakalayabilmesidir.
 
-**Ana makaledeki yeri.** Pandey ve arkadaşları (2025, Bölüm 2.1) bu çalışmanın P-MARt'tan üç projeyle Singleton, Factory Method ve Prototype desenleri üzerinde değerlendirildiğini ve Java projelerinde %95,9 F1 skoruna ulaştığını aktarmaktadır. Yazarlara göre yöntem birçok desen için %100 duyarlılık sağlamakta, ancak kapsamlı bir ön işleme gerektirmektedir (Pandey vd., 2025, Bölüm 1). Karşılaştırma tablolarında DPD, Prototype ve Singleton desenlerinde 1,00 kesinlik ve 1,00 duyarlılık ile en iyi sonucu veren yöntemdir (Tablo 10 ve 11).
+**Ana makaledeki yeri.** Pandey ve arkadaşları (2025, Bölüm 2.1) bu çalışmanın P-MARt'tan üç projeyle Singleton, Factory Method ve Prototype desenleri üzerinde değerlendirildiğini ve Java projelerinde %95,9 F1 skoruna ulaştığını aktarmaktadır. Yazarlara göre yöntem birçok desen için %100 duyarlılık sağlamakta, ancak kapsamlı bir ön işleme gerektirmektedir (Pandey vd., 2025, Bölüm 1). Karşılaştırma tablolarında DPD, Prototype ve Singleton desenlerinde 1,00 kesinlik ve 1,00 duyarlılık ile en iyi sonucu veren yöntemdir (Pandey vd., 2025, Tablo 10 ve 11).
 
 **Bıraktığı sınırlılık.** Grafik tabanlı yaklaşım, programın yapısının eksiksiz biçimde çıkarılabilmesine dayanır. Bu da genellikle kodun ayrıştırılabilir, çoğu durumda derlenebilir olmasını ve her desen için yapısal bir tanımın elle hazırlanmasını gerektirir. Pandey ve arkadaşları (2025) tam da bu noktayı hedef almaktadır: Sürekli entegrasyon süreçlerinde derlenemeyen kod parçalarından AST çıkarmak güçtür.
 
@@ -34,7 +34,7 @@ Bu yaklaşımlar desene özgü kuralları bir ölçüde veriden öğrenmektedir.
 
 **Çalışmanın özü.** Barbudo ve arkadaşları (2021), GEML adını verdikleri **dilbilgisi tabanlı evrimsel makine öğrenmesi** yaklaşımını önermiştir. Bu yaklaşımda evrimsel bir algoritma, yazılımın çeşitli özelliklerinden yararlanarak desenleri tanımlayan kuralları üretmektedir. Üretilen kurallar daha sonra kural tabanlı bir sınıflandırıcıda kullanılmaktadır (Pandey vd., 2025, Bölüm 2.1). Böylece kurallar insan tarafından yazılmamakta, veriden öğrenilmektedir. Bununla birlikte kurallar okunabilir biçimde kalmaktadır.
 
-**Ana makaledeki yeri.** GEML, P-MARt'taki Java programlarında yaygın 15 desen üzerinde 0,56 ile 1 arasında F1 skorlarına ulaşmıştır. Pandey ve arkadaşları (2025) desen seçiminde kısmen bu çalışmadan esinlendiklerini belirtmektedir. Karşılaştırma tablolarında GEML, Singleton (0,94) ve Factory Method (0,84) desenlerinde en yüksek iki F1 değeri arasında yer almaktadır (Tablo 12).
+**Ana makaledeki yeri.** GEML, P-MARt'taki Java programlarında yaygın 15 desen üzerinde 0,56 ile 1 arasında F1 skorlarına ulaşmıştır. Pandey ve arkadaşları (2025) desen seçiminde kısmen bu çalışmadan esinlendiklerini belirtmektedir. Karşılaştırma tablolarında GEML, Singleton (0,94) ve Factory Method (0,84) desenlerinde en yüksek iki F1 değeri arasında yer almaktadır (Pandey vd., 2025, Tablo 12).
 
 **Bıraktığı sınırlılık ve devraldığı güç.** GEML'in en önemli üstünlüğü **açıklanabilirliktir**. Ürettiği kurallar bir sınıflandırma kararının gerekçesini kullanıcıya gösterebilmektedir. Pandey ve arkadaşları (2025, Bölüm 7) da kendi yaklaşımlarının bu özelliği taşımadığını açıkça kabul etmektedir. Öte yandan GEML de etiketli veriye ve yazılımın yapısal özelliklerinin çıkarılmasına dayanmaktadır.
 
@@ -49,7 +49,7 @@ Bu modellerin DPR açısından önemi, desene özgü özellikleri elle tanımlam
 
 ### 6.6. Beşinci dönem: Dil modelleriyle tasarım deseni tanıma (Chand vd., 2023 ve sonrası)
 
-Dil modellerinin DPR'de kullanılması oldukça yenidir. Ana makalenin aktardığına göre Parthasarathy ve arkadaşları (2022), C++ ile yazılmış endüstriyel denetleyici-işleyici desenlerinde ön eğitimli bir modelle 0,473 ile 0,85 arasında F1 değerleri elde etmiştir. Aynı araştırma grubunun 2023 ve 2024 çalışmaları da otomotiv alanındaki C++ kodları ve küçük Singleton örnekleri üzerinde yapılmıştır (Pandey vd., 2025, Bölüm 2.1).
+Dil modellerinin DPR'de kullanılması oldukça yenidir. Parthasarathy ve arkadaşları (2022, akt. Pandey vd., 2025), C++ ile yazılmış endüstriyel denetleyici-işleyici desenlerinde ön eğitimli bir modelle 0,473 ile 0,85 arasında F1 değerleri elde etmiştir. Aynı araştırma grubunun 2023 ve 2024 çalışmaları da otomotiv alanındaki C++ kodları ve küçük Singleton örnekleri üzerinde yapılmıştır (Pandey vd., 2025, Bölüm 2.1).
 
 **Chand ve arkadaşları (2023): Doğrudan öncül.** Bu çalışma, incelenen makalenin doğrudan öncülüdür ve iki makalenin yazar kadrosu büyük ölçüde aynıdır. Chand ve arkadaşları (2023), kelime tabanlı bir model olan Word2Vec ile AST tabanlı bir model olan Code2Vec'i iki otomotiv kod tabanında (AndroidAuto ve GENIVI) ön eğitime tabi tutmuştur. Ardından modeller k-means kümeleme ile Singleton, Prototype ve Builder desenlerini içeren küçük açık kaynak örnekler üzerinde değerlendirilmiştir. Code2Vec ortalama 0,78 F1 skoruyla Word2Vec'i (0,69) geride bırakmıştır (Pandey vd., 2025, Bölüm 1 ve 3.2).
 
@@ -105,8 +105,6 @@ Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1995). *Design patterns: Elem
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
 
 Tsantalis, N., Chatzigeorgiou, A., Stephanides, G., & Halkidis, S. T. (2006). Design pattern detection using similarity scoring. *IEEE Transactions on Software Engineering, 32*(11), 896–909. https://doi.org/10.1109/TSE.2006.112
-
-
 
 Wang, Y., Wang, W., Joty, S., & Hoi, S. C. H. (2021). CodeT5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing* (pp. 8696–8708). https://doi.org/10.18653/v1/2021.emnlp-main.685
 
