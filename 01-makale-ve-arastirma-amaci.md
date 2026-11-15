@@ -1,5 +1,7 @@
 # Büyük Dil Modelleri ile Tasarım Desenlerinin Tanınması: Akademik Makale İncelemesi
 
+**Rapor deposu:** https://github.com/harunmyesilyurt/design-pattern-recognition-llm-review
+
 ## 1. Makalenin Kimliği ve Seçilme Gerekçesi
 
 **Makale adı:** Design Pattern Recognition: A Study of Large Language Models  
@@ -15,7 +17,7 @@ Bu incelemede, Pandey ve arkadaşlarının (2025) büyük dil modelleri kullanı
 
 Bu raporun amacı, incelenen çalışmanın araştırma problemini, yöntemini ve bulgularını sistematik biçimde değerlendirmek; kullanılan yaklaşımın nesne yönelimli programlama ile bağını açıklamak; önceki araştırmalarla ilişkisini ortaya koymak ve yöntemin geliştirilmesine yönelik öneriler sunmaktır. Rapor, yeni bir yazılım uygulaması geliştirmekten ziyade yayımlanmış bir bilimsel çalışmanın eleştirel incelemesine odaklanmaktadır.
 
-> **İndeks kontrol notu:** Ders yönergesindeki SCI/SCIE şartı açısından derginin güncel Web of Science Master Journal List kaydı teslimden önce ayrıca kontrol edilerek raporda doğrulanmalıdır. Bu dosyada henüz bağımsız indeks doğrulama belgesi sunulmamaktadır.
+> **İndeks bilgisi:** Makalenin yayımlandığı *Empirical Software Engineering* dergisi (ISSN 1382-3256, eISSN 1573-7616), Clarivate Journal Citation Reports'ta **Science Citation Index Expanded (SCIE)** kapsamında ve "Computer Science, Software Engineering" kategorisinde listelenmektedir. Bu bilgi, Sakarya Üniversitesi Kütüphanesi kampüs dışı erişimi üzerinden Journal Citation Reports'ta kontrol edilmiştir (JCR veri kümesi güncelleme tarihi: 14 Ekim 2026; en güncel JCR yılı: 2025).
 
 ## 2. Makalenin Temel Konusu, Amacı ve Araştırma Soruları
 
@@ -61,9 +63,3 @@ Makale, Java kaynak kodları ve seçili beş GoF tasarım deseni üzerinde gerç
 ## Kaynakça (bu dosyada kullanılan)
 
 Pandey, S. K., Chand, S., Horkoff, J., Staron, M., Ochodek, M., & Durisic, D. (2025). Design pattern recognition: A study of large language models. *Empirical Software Engineering, 30*, Article 69. https://doi.org/10.1007/s10664-025-10625-1
-
----
-
-**Çalışma notu:** Bu dosya raporun başlangıç taslağıdır. İzleyen aşamalarda yöntem, bulgular, OOP bağlantısı, en az üç temel önceki kaynak, kişisel değerlendirmeler ve birleşik kaynakça ayrı bölümler olarak eklenecektir.  
-
-
