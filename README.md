@@ -1,6 +1,8 @@
 # Büyük Dil Modelleri ile Tasarım Desenlerinin Tanınması: Akademik Makale İncelemesi
 
-Bu depo, Sakarya Üniversitesi Bilgisayar Mühendisliği yüksek lisans programındaki **Nesne Dayalı Programlama** dersi kapsamında hazırlanan akademik makale incelemesini içermektedir. Çalışma, ödev seçeneklerinden **B seçeneği (Akademik Makale İncelemesi)** kapsamında bireysel olarak hazırlanmıştır.
+Bu depo, Sakarya Üniversitesi Bilgisayar Mühendisliği yüksek lisans programındaki **Nesneye Dayalı Programlama** dersi kapsamında hazırlanan akademik makale incelemesini içermektedir. Çalışma, ödev seçeneklerinden **B seçeneği (Akademik Makale İncelemesi)** kapsamında bireysel olarak hazırlanmıştır.
+
+**Depo bağlantısı:** https://github.com/harunmyesilyurt/design-pattern-recognition-llm-review
 
 ## İncelenen makale
 
@@ -13,16 +15,15 @@ Makale, Code2Vec, CodeBERT, CodeGPT, CodeT5 ve RoBERTa modellerinin Java kaynak 
 ```
 design-pattern-recognition-llm-review/
 ├── README.md
-├── report/
-│   ├── 01-makale-ve-arastirma-amaci.md
-│   ├── 02-arastirma-yontemi-ve-teknolojik-yaklasimlar.md
-│   ├── 03-bulgular-ve-sonuclar.md
-│   ├── 04-literatur-ve-alanin-gelisimi.md
-│   ├── 05-elestirel-degerlendirme.md
-│   ├── 06-sonuc.md
-│   └── rapor-birlesik.md
-└── references/
-    └── references.md
+├── 01-makale-ve-arastirma-amaci.md
+├── 02-arastirma-yontemi-ve-teknolojik-yaklasimlar.md
+├── 03-bulgular-ve-sonuclar.md
+├── 04-nesneye-dayali-programlama-iliskisi.md
+├── 05-literatur-ve-alanin-gelisimi.md
+├── 06-elestirel-degerlendirme.md
+├── 07-sonuc.md
+├── rapor-birlesik.md
+└── references.md
 ```
 
 ## Rapor bölümleri
@@ -32,14 +33,20 @@ design-pattern-recognition-llm-review/
 | `01-makale-ve-arastirma-amaci.md` | 1–2 | Makalenin künyesi, araştırma problemi, amacı ve araştırma soruları |
 | `02-arastirma-yontemi-ve-teknolojik-yaklasimlar.md` | 3 | Veri kümesi, modeller, gömme vektörü + k-NN süreci, değerlendirme ölçütleri |
 | `03-bulgular-ve-sonuclar.md` | 4 | Araştırma sorularının makalenin sonuçlarına göre yanıtlanması |
-| `04-literatur-ve-alanin-gelisimi.md` | 5 | Tsantalis vd. (2006), Barbudo vd. (2021) ve Chand vd. (2023) üzerinden alanın gelişimi |
-| `05-elestirel-degerlendirme.md` | 6 | Yöntem, veri, istatistik ve genellenebilirlik açısından eleştirel değerlendirme |
-| `06-sonuc.md` | 7 | Genel sonuç, alana katkı ve gelecek çalışma önerileri |
+| `04-nesneye-dayali-programlama-iliskisi.md` | 5 | Makaledeki fikirlerin NDP ilkeleri, örnek kodlar ve SOLID ile ilişkisi |
+| `05-literatur-ve-alanin-gelisimi.md` | 6 | Tsantalis vd. (2006), Barbudo vd. (2021) ve Chand vd. (2023) üzerinden alanın gelişimi |
+| `06-elestirel-degerlendirme.md` | 7 | Yöntem, veri, istatistik ve genellenebilirlik açısından eleştirel değerlendirme |
+| `07-sonuc.md` | 8 | Genel sonuç, alana katkı ve gelecek çalışma önerileri |
 | `rapor-birlesik.md` | Tümü | Tüm bölümlerin ve birleşik kaynakçanın tek dosyada toplandığı teslim sürümü |
+| `references.md` | Kaynakça | Ana makale ve kullanılan tüm kaynakların APA 7 biçimindeki künyeleri |
+
+## Makalenin indeks bilgisi
+
+*Empirical Software Engineering* dergisi Clarivate Journal Citation Reports'ta Science Citation Index Expanded (SCIE) kapsamında, "Computer Science, Software Engineering" kategorisinde listelenmektedir.
 
 ## Kaynaklar
 
-Ana makaleye ek olarak alanın gelişimini incelemek için üç temel kaynak kullanılmıştır: Tsantalis ve arkadaşları (2006), Barbudo ve arkadaşları (2021) ve Chand ve arkadaşları (2023). Tüm künyeler APA 7 biçiminde `references/references.md` dosyasında yer almaktadır.
+Ana makaleye ek olarak alanın gelişimini incelemek için üç temel kaynak kullanılmıştır: Tsantalis ve arkadaşları (2006), Barbudo ve arkadaşları (2021) ve Chand ve arkadaşları (2023). Tüm künyeler APA 7 biçiminde `references.md` dosyasında yer almaktadır.
 
 ## Yöntem notu
 
